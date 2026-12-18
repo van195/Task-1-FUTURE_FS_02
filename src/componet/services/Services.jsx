@@ -98,7 +98,18 @@ const Services = () => {
            <div className="sSection right">
               <div className="theResumeContainer">
                 <div className="theResumeUpper">
+                  <p className="theParagraph">
+                    Hello, I'm a passionate Full-Stack Developer with a strong interest in building modern, user-friendly, and impactful web applications. I enjoy bringing ideas to life through clean design, thoughtful problem-solving, and practical technology solutions.
 
+                   My development journey has allowed me to work on projects ranging from dynamic e-commerce platforms to systems designed to solve real-world problems. 
+                   </p>
+                   <p className="theParagraph"> 
+                    I have experience working with technologies such as React, JavaScript, Node.js, Express.js, PostgreSQL, and Docker, building applications from the user interface to the backend architecture.
+
+                   I believe great software is more than just writing code; it's about understanding people's needs, creating meaningful experiences, and building solutions that make a difference. I'm continuously exploring new technologies, improving my skills, and challenging myself through new projects and collaborations.
+
+                   I'm always excited to connect with people, exchange ideas, and turn ambitious concepts into reality.
+                   </p>
                 </div>
                 <div className="theResumeLower">
                     <img src="202612180830-89b40c25-58c9-4da2-8985-a8f50dd39552.png" alt="" className="theProfile" />
