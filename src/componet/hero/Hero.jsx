@@ -76,11 +76,11 @@ const Hero = () =>{
                 <motion.a variants={aeardVariantfollow} href="https://www.linkedin.com/in/niftalem-nigussie-83756333b/">
                  <img src="/LinkedIn.png" alt="" />
                 </motion.a>
-                 <motion.a variants={aeardVariantfollow} href="/">
-                <img src="/instagram.png" alt="" />
+                 <motion.a variants={aeardVariantfollow} href="t.me/MedusaEcommers">
+                <img src="/telegram.png" alt="" />
                 </motion.a>
                  <motion.a variants={aeardVariantfollow} href="/">
-                <img src="/youtube.png" alt="" />
+                <img src="/instagram.png" alt="" />
                 </motion.a>
                 <motion.div variants={aeardVariantfollow} className="followTextContainer">
                     <div className="followText">Follow Me</div>
@@ -98,13 +98,10 @@ const Hero = () =>{
                 <motion.a 
                 href="/#contact"
                  className="contactLink"
-                 
-                
-                 ></motion.a>
+                ></motion.a>
                 <motion.div
                 animate={{
                   rotate:[0,360]
-    
                 }}
                  transition={{
                     duration:10,
@@ -130,11 +127,12 @@ const Hero = () =>{
                     <div className="arrow">
                       <svg xmlns = "http://www.w3.org/2000/svg"
                       viewBox=" 0 0 24 24"
-                      width="50"
+                      width="10"
                       height="50"
                       fill="none"
                       stroke="black"
                       strokeWidth="2"
+                      className="theArrowArea"
                       >
                           <line x1= "6" y1="18" x2="18" y2="6"/>
                           <polyline points="9 6 18 6 18 15"/>
@@ -150,7 +148,7 @@ const Hero = () =>{
               </Suspense>
             </Canvas>
             <div className="himg">
-              <img src="/hero.png" alt="" />
+              <img src="/backgroundremovedImageOfMIne.png" alt="" />
             </div>
           </div>
         </div>

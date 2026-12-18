@@ -15,18 +15,18 @@ return(
             <TypeAnimation
               sequence={[
                 // Same substring at the start will only be typed out once, initially
-                'We produce food for Mice',
+                'Niftalem built a robust, high-converting custom e-commerce web application using the MERN stack.',
                 2000, // wait 1s before replacing "Mice" with "Hamsters"
                 
               ]}
               wrapper="span"
               speed={40}
-            deletionSpeed={60}
+              deletionSpeed={60}
 
               repeat={Infinity}
             />
           </div>
-        <img src="/man.png" alt="" />
+        <img src="/Screenshot 2026-12-18 121917-Photoroom.png" alt="" />
     </motion.div>
 )
 }
