@@ -9,10 +9,10 @@ import { animate } from "motion";
 import { motion, useInView } from "motion/react";
 import { transition } from "three/examples/jsm/tsl/display/TransitionNode.js";
 import { useRef } from "react";
-import slide_image1 from "/p1.jpg"
-import slide_image2 from "/p2.jpg"
-import slide_image3 from "/p3.jpg"
-import slide_image4 from "/p4.jpg"
+import slide_image1 from "/roastery coffee thumbl.png"
+import slide_image2 from "/food-ordeing.png"
+import slide_image3 from "/exodus thumbnali.png"
+import slide_image4 from "/dan thumbnali.png"
 import slide_image5 from "/p5.jpg"
 
 import "./swiper.css"
@@ -98,14 +98,9 @@ const ref = useRef();
               <img src={slide_image4} alt="slide_image" />
               <h3>Social media app</h3>
             </SwiperSlide>
+        
             <SwiperSlide>
               <img src={slide_image5} alt="slide_image" />
-            </SwiperSlide>
-            <SwiperSlide>
-              <img src={slide_image5} alt="slide_image" />
-            </SwiperSlide>
-            <SwiperSlide>
-              <img src={slide_image4} alt="slide_image" />
             </SwiperSlide>
 
             <div className="slider-controler">
