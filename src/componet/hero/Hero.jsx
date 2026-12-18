@@ -37,6 +37,7 @@ const aeardVariantfollow = {
 const Hero = () =>{
     return(
         <div className="hero">
+            
             <div className="hsection left">
                 {/*TITLE*/ }
                 <motion.h1
@@ -47,7 +48,7 @@ const Hero = () =>{
                 className="htitle">
                     Hey,There
                     <br />
-                    <span>I'm Robert!</span>
+                    <span>I'm Niftalem!</span>
                 </motion.h1>
                     {/*AWARDS*/ }
                 <motion.div 
@@ -57,7 +58,7 @@ const Hero = () =>{
                 className="awards">
 
                         <motion.h2  variants={aeardVariant}>Top Rated Designer </motion.h2>
-                        <motion.p  variants={aeardVariant}>it's been a while since i start to develop, so i got a much experiance</motion.p>
+                        <motion.p  variants={aeardVariant}>it's been a while since i start to develop, so i got a much experience</motion.p>
                         <motion.div  variants={aeardVariant} className="awardList">
                             <motion.img  variants={aeardVariant} src="/award1.png" alt="" />
                             <motion.img  variants={aeardVariant} src="/award2.png" alt="" />
@@ -72,8 +73,8 @@ const Hero = () =>{
                 initial="initial"
                 animate="animate"
               className="FOLOW">
-                <motion.a variants={aeardVariantfollow} href="/">
-                <img src="/facebook.png" alt="" />
+                <motion.a variants={aeardVariantfollow} href="https://www.linkedin.com/in/niftalem-nigussie-83756333b/">
+                 <img src="/LinkedIn.png" alt="" />
                 </motion.a>
                  <motion.a variants={aeardVariantfollow} href="/">
                 <img src="/instagram.png" alt="" />
