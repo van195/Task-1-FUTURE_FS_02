@@ -1,0 +1,33 @@
+.contact{
+    height: 100%;
+    display: flex;
+    gap: 100px;
+}
+.cSection{
+    width: 50%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+
+}
+.cTitle{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.formItem{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+form{
+    display: flex;
+    flex-direction:column ;
+    gap: 20px;
+}
+@media (max-width:768px) {
+    .contact{
+        flex-direction: column;
+    }
+    .cSection{
+        width: 100%;
+    }
+}

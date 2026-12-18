@@ -1,0 +1,53 @@
+.portfolio{
+    height: 600vh;
+    position: relative;
+
+}
+.pList{
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: 100vh;
+    width: max-content;
+}
+.pItem{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pItem:nth-child(1){
+background: linear-gradient(to right,#12071f,#210b3a);
+}
+.pImg{
+    width: 40%;
+    border-radius:20px;
+    overflow: hidden;
+}
+.pImg img{
+   height: 100%;
+    width: 100%;
+    object-fit:cover; 
+}
+.pText{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.pText h1{
+    font-size: 56px;
+}
+.pText p{
+    font-weight: 300;
+}
+.pText button{
+    background-color: pink;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+}
