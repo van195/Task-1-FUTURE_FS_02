@@ -30,13 +30,69 @@
     }
 }
 .formItem{
-     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: -20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 90%;
+    height:80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    .theNameSection{
+        display: flex;
+        gap: 28px;
+         .FirstName,.LastName{
+        width: 100%;
+        height: 40px;
+        border-radius: 7px;
+        border: 1px solid #ffffff72;
+        background-color: transparent;
+         &::placeholder{
+            padding-left: 10px;
+        }
+    }
+    }
+    .theRest{
+        width: 100%;
+        height: 40px;
+        border-radius: 7px;
+        border: 1px solid #ffffff72;
+        background-color: transparent;
+        &::placeholder{
+            padding-left: 10px;
+        }
+    }
+    .theTextBox{
+        width: 100%;
+        height: 70px;
+        border-radius: 7px;
+        border: 1px solid #ffffff72;
+        background-color: transparent;
+        &::placeholder{
+            padding-left: 10px;
+        }
+    }
+    .theRest.submit{
+        background-color: #4c3868;
+        color:azure;
+        border: none;
+        cursor: pointer;
+        &::hover{
+            
+        }
+    }
 }
 form{
+    margin-left: 50px;
+    padding: 10px;
+    width: 100%;
+    height: 500px;
     display: flex;
     flex-direction:column ;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
-    border: 1px solid #0A0D17;
+    background-color: #605b6624;
+    border-radius: 20px;
 }
 @media (max-width:768px) {
     .contact{
