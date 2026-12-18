@@ -1,11 +1,16 @@
 .contact{
+    width: 141%;
     height: 100%;
     display: flex;
     gap: 100px;
+    margin-left:-210px;
+    background: linear-gradient(180deg,#2d1e4e,#0A0D17);
+    display: flex;
+    align-items: center ;
 }
 .cSection{
-    width: 50%;
-    height: 100%;
+    width: 40%;
+    height: 80%;
     padding: 20px;
     display: flex;
     align-items: center;
@@ -14,6 +19,15 @@
 }
 .cTitle{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    .gradient-text {
+        background: linear-gradient(
+            90deg,
+            #E5C8FF,
+            #A05BE2
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
 }
 .formItem{
      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -22,6 +36,7 @@ form{
     display: flex;
     flex-direction:column ;
     gap: 20px;
+    border: 1px solid #0A0D17;
 }
 @media (max-width:768px) {
     .contact{

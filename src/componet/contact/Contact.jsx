@@ -5,7 +5,11 @@ const Contact = () =>{
         <div className="contact">
           <div className="cSection">
             <form action="">
-                <h1 className="cTitle">Let's Keep In touch</h1>
+                  <h1 className="cTitle">
+                    <h1>
+                       Get in <span className="gradient-text">touch</span>
+                    </h1>
+                  </h1>
                 <div className="formItem">
                    <h4>Hit me up, we can do a lot of cool stuf... </h4>
                     
