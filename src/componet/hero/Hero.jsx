@@ -91,9 +91,6 @@ const Hero = () =>{
                 {/*CERTIFICATE*/ }
                 <div className="certificate">
                     <img src="/certificate.png" alt="" />
-                    LMA CERTIFIED<br/>
-                     PROFESSIONAL<br/>
-                     UI DESIGNER<br/>
                 </div>
                 <motion.a 
                 href="/#contact"
@@ -127,7 +124,7 @@ const Hero = () =>{
                     <div className="arrow">
                       <svg xmlns = "http://www.w3.org/2000/svg"
                       viewBox=" 0 0 24 24"
-                      width="10"
+                      width="50"
                       height="50"
                       fill="none"
                       stroke="black"
