@@ -2,14 +2,49 @@
    height: 100%;
    overflow: hidden;
    display: flex; 
-    
 }
 .sSection{
     width: 50%;
     display: flex;
     flex-direction:column ;
     justify-content: center;
+    
 }
+.sSection.right{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    padding: 10px;
+    .theResumeContainer{
+       padding: 3px;
+       width: 100%;
+       height: 96%;
+       border:1px solid #1c1a1e86;
+       border-radius: 20px;
+       display: flex;
+       flex-direction: column-reverse;
+       .theResumeUpper{
+        flex: 1;
+        background-color: #223e5e;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+       }
+       .theResumeLower{
+        flex: 2;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        overflow: hidden;
+          .theProfile{
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+          }
+       }
+
+    }
+}
+
 .sTitle{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 78px;

@@ -47,19 +47,19 @@ const services = [
     id: 1,
     img:"/service1.png",
     title:"Web Developmemt",
-    counter:35,
+    counter:12,
   },
   {
     id: 2,
     img:"/service2.png",
     title:"Product Design",
-    counter:23,
+    counter:15,
   },
   {
     id: 3,
     img:"/service3.png",
     title:"Branding",
-    counter:46,
+    counter:9,
   },
 
 ];
@@ -70,7 +70,7 @@ const Services = () => {
     const isInView= useInView(ref,{margin:"-200px"});
     return(
         <div className="services" ref={ref }>
-           <div className="sSection left">
+            <div className="sSection left">
 
                  <motion.h1 variants={textVariants} animate={isInView ? "animate":"initial"} className="sTitle">How do I help?</motion.h1>
 
@@ -91,12 +91,19 @@ const Services = () => {
                     
                 </motion.div>
                 <div className="counterList">
-                 <Counter from={0} to={104} text="Projects Completed"/>
-                 <Counter from={0} to={72} text="Happy Clients"/>
+                 <Counter from={0} to={15} text="Projects Completed"/>
+                 <Counter from={0} to={12} text="Happy Clients"/>
                 </div>
            </div>
            <div className="sSection right">
-             
+              <div className="theResumeContainer">
+                <div className="theResumeUpper">
+
+                </div>
+                <div className="theResumeLower">
+                    <img src="202612180830-89b40c25-58c9-4da2-8985-a8f50dd39552.png" alt="" className="theProfile" />
+                </div>
+              </div>
            </div>
         </div>
     )
